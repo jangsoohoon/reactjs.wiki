@@ -68,7 +68,7 @@ usEffect(()=>{
 ### 10. multiple useEffect
 > if you have multiple effects to run make sure you separate them out rather than having all the code in a single useEffects
 
-![](file:///Users/byunghyunko/Downloads/React%20Hooks%20Tutorial%20-%2011%20-%20useEffect%20with%20incorrect%20dependency%20-%20YouTube%20%F0%9F%94%8A%202020-08-26%2000-46-29.png)
+![](https://user-images.githubusercontent.com/3907357/91197397-3b751300-e736-11ea-9d04-0caebf8a2b8d.png)
 
 
 
