@@ -33,7 +33,39 @@ usEffect(()=>{
 > this runs both after the first render and after every update.
 
 ### 6. conditionally run effects
->
+```
+const [count, setCount] = useState(0)
+const [name, setName] = usState('')
+usEffect(()=>{
+    document.title = 'you clicked ${count} times'
+}, [count])
+```
+
+### 7. Run effects only once
+```
+const [count, setCount] = useState(0)
+const [name, setName] = usState('')
+usEffect(()=>{
+    document.title = 'you clicked ${count} times'
+}, [])
+```
+
+### 8.useEffect with clanup
+```
+usEffect(()=>{
+    document.title = 'you clicked ${count} times'
+    window.addEventListener('mousemove', logMousePosition)
+    
+    return () => {
+        window.removeEventListener('mousemove', logMousePosition). 
+    }
+}, [])
+```
+> return function same with component unmounting
+
+### 9.useEffect with incorrect dependancy
+
+
 
 
 
