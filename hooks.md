@@ -1,0 +1,39 @@
+## what are the hooks
+> Hooks are a new feature addition in React version 16.8 which allow you to use React features without having to write a class.
+>> Hooks don't work inside class
+
+### 1. useState.
+> const [count, setCount] = useState(0)
+
+### 2.previous state
+```
+for(let i=0;I<5;i++){
+   setCount(prevCount=>prevCount+1)
+})
+```
+
+### 3.useState with object
+> const [name, setName] = useState({firstName:'', lastName:''})
+> setName({firstName:e.target.value}) ==> this will remove the lastName.
+> this is because useState does not automatically merge the object. we have to do it manually when we change the object in useState
+> So setName({...name, firstName:e.target.value}) is the correct
+
+### 4.useState with array
+> almost same with object.
+
+### 5. useEffect
+>this let us perform side effects in functional components
+>it is a close replacement for componentDidMount, componentDidUpdate and componentWillUnmount
+```
+const [count, setCount] = useState(0)
+usEffect(()=>{
+    document.title = 'you clicked ${count} times'
+})
+```
+> this runs both after the first render and after every update.
+
+### 6. conditionally run effects
+>
+
+
+
