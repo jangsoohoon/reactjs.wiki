@@ -71,7 +71,7 @@ usEffect(()=>{
 ![](https://user-images.githubusercontent.com/3907357/91197397-3b751300-e736-11ea-9d04-0caebf8a2b8d.png)
 
 ### 11. Fetching data with useEffect
->
+![](https://user-images.githubusercontent.com/3907357/91199299-ab849880-e738-11ea-8603-1a4572b28678.png)
 
 
 
