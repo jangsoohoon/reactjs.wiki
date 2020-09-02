@@ -220,4 +220,18 @@ _.reduce({ 'a': 1, 'b': 2 }, function(result, n, key) {
 // → { 'a': 3, 'b': 6 }
 ```
 
-### 
+### deepClone()
+```
+import * as _ from 'lodash';
+ 
+const object1 = {
+  a: 1,
+  b: 2
+};
+
+const object2 = _.cloneDeep(object1);
+object2.a = 100;
+
+console.log(object2.a); //100
+console.log(object2.b); //2
+```
