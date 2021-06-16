@@ -322,6 +322,16 @@ functionDataFtchingTwo(){
 
 ```
 
+### useCallback
+
+***
+
+this will be used when we need to reuse the specific func.
+this can be applied to onChange which used a lot in a state.
+ 
+Pass an inline callback and an array of dependencies. useCallback will return a memoized version of the callback that only changes if one of the dependencies has changed. This is useful when passing callbacks to optimized child components that rely on reference equality to prevent unnecessary renders (e.g. shouldComponentUpdate).
+***
+
 
 
 
